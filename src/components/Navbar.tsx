@@ -2,10 +2,11 @@ import { useEffect, useState } from "react";
 
 const SECTIONS = [
   { id: "home", label: "HOME" },
-  { id: "studio-projects", label: "STUDIO PROJECTS" },
   { id: "about", label: "ABOUT" },
+  { id: "studio-projects", label: "STUDIO PROJECTS" },
   { id: "contact", label: "CONTACT" },
 ];
+
 
 
 const Navbar = () => {
