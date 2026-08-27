@@ -79,7 +79,7 @@ const About = () => {
           {PARAGRAPHS.map((p, i) => (
             <p
               key={i}
-              className={`font-mono-body font-light text-[0.95rem] md:text-lg leading-[1.65] md:leading-[1.8] transition-all duration-700 ${
+              className={`font-mono-body font-light text-[0.95rem] md:text-lg leading-[1.65] md:leading-[1.8] [text-wrap:pretty] transition-all duration-700 ${
                 shown[i + 1] ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
             >
