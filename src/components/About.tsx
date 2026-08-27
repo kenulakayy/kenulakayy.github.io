@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 
 const PARAGRAPHS = [
-  "Kenula began his musical journey at just 11 years old, initially producing EDM before eventually exploring new creative directions. He later shifted his focus towards Pop, Singer/Songwriter, R&B, and Indie, continuing to grow and experiment with different sounds.",
-  "Currently based in Melbourne, Kenula holds years of industry experience across a number of productions and recordings, with his main vision being to create something unique, while thoughtfully bringing together and complementing the artist’s own creative vision. He has also been singing and writing originals and covers on YouTube since 2020, before releasing his debut single “Now That You Know” on streaming platforms in 2023 and with his most recent release being the 6 song EP “Bedroom”, released in 2025.",
-  "Influenced by artists and producers such as Ed Sheeran, FINNEAS, Mike Sabbath, Jeremy Zucker, Lauv, Lizzie McAlpine and Asha Banks, Kenula focuses on evoking the right emotion through his productions and compositions. As he continues to evolve as a Music Producer, Audio Engineer and Singer/Songwriter, he is excited to see where his journey in music takes him.",
+  "Kenula began his musical journey at just 11 years old, initially producing EDM before eventually exploring new creative directions. He later shifted his focus towards Pop, Singer/Songwriter, R&B, and Indie, continuing to grow and experiment with\u00A0different\u00A0sounds.",
+  "Currently based in Melbourne, Kenula holds years of industry experience across a number of productions and recordings, with his main vision being to create something unique, while thoughtfully bringing together and complementing the artist’s own creative vision. He has also been singing and writing originals and covers on YouTube since 2020, before releasing his debut single “Now That You Know” on streaming platforms in 2023 and with his most recent release being the 6 song EP “Bedroom”, released\u00A0in\u00A02025.",
+  "Influenced by artists and producers such as Ed Sheeran, FINNEAS, Mike Sabbath, Jeremy Zucker, Lauv, Lizzie McAlpine and Asha Banks, Kenula focuses on evoking the right emotion through his productions and compositions. As he continues to evolve as a Music Producer, Audio Engineer and Singer/Songwriter, he is excited to see where his journey in\u00A0music\u00A0takes\u00A0him.",
 ];
 
 
@@ -79,7 +79,7 @@ const About = () => {
           {PARAGRAPHS.map((p, i) => (
             <p
               key={i}
-              className={`font-mono-body font-light text-[0.95rem] md:text-lg leading-[1.65] md:leading-[1.8] transition-all duration-700 ${
+              className={`font-mono-body font-light text-[0.95rem] md:text-lg leading-[1.65] md:leading-[1.8] [text-wrap:pretty] transition-all duration-700 ${
                 shown[i + 1] ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
             >
