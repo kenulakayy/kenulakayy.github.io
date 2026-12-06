@@ -57,8 +57,8 @@ const About = () => {
       <div className="absolute inset-0 z-0 overflow-hidden">
         <img
           ref={bgRef}
-          src="/images/ABOUT-COVER_PAGE-1920.webp"
-          srcSet="/images/ABOUT-COVER_PAGE-1920.webp 1920w, /images/ABOUT-COVER_PAGE-2880.webp 2880w"
+          src="/images/ABOUT%20NEW-COVER_PAGE-1920.webp"
+          srcSet="/images/ABOUT%20NEW-COVER_PAGE-1920.webp 1920w, /images/ABOUT%20NEW-COVER_PAGE-2880.webp 2880w"
           alt="About background"
           className="w-full h-full object-cover scale-[1.2] will-change-transform transition-transform duration-700"
           loading="lazy"
